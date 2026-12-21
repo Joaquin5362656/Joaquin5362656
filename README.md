@@ -65,6 +65,18 @@ Busco mi **primer trabajo como desarrollador backend Java** (híbrido o presenci
 
 ---
 
+### 🏦 [ByteBank — banca online por microservicios](https://github.com/Jorexdev/bytebank-equipo-02)
+> Proyecto grupal de banca online desarrollado en Java y Spring Boot. Durante dos sprints semanales trabajé sobre un código base recibido de un equipo anterior: revisamos su estado, reproducimos incidencias y evolucionamos el sistema con cambios verificados.
+
+**Stack:** Java 17 · Spring Boot · PostgreSQL · Kafka · Docker · JUnit · Testcontainers
+
+- Trabajo sobre código heredado, manteniendo la arquitectura y los contratos existentes.
+- Implementé pagos con tarjeta conectados al libro de cuentas, con límite diario, bloqueo ante pagos simultáneos y compensación si falla el guardado.
+- Evolucioné el modelo de cuentas para admitir hasta cuatro titulares, migrando los datos existentes y adaptando accesos, transferencias, emisión de tarjetas y notificaciones.
+- Añadí pruebas unitarias y de integración para validar las reglas de pago, la persistencia y la concurrencia.
+
+---
+
 ### 🧭 [Sistema de Gestión de Marketing y Leads](https://github.com/Joaquin5362656/Marketing-Lead-Management)
 > Backend del módulo de **Marketing y Leads** para PSA, desarrollado con **Spring Boot**. El sistema permite gestionar campañas, registrar leads, consultar su estado y calcular indicadores como ROI a partir de datos comerciales.
 
