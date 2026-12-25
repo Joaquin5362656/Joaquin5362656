@@ -52,16 +52,27 @@ Busco mi **primer trabajo como desarrollador backend Java** (híbrido o presenci
 
 ## 📂 Proyectos destacados
 
-### ⚙️ [SportPulseMS](https://github.com/Joaquin5362656/Equipo07-SportPulseMS)
-> Sistema backend basado en microservicios para la gestión de ligas, equipos, partidos y estadísticas deportivas, con un gateway centralizado y agregación de datos en tiempo real.
+### 🧭 [Sistema de Gestión de Marketing y Leads](https://github.com/Joaquin5362656/Marketing-Lead-Management)
+> Backend del módulo de **Marketing y Leads** para PSA, desarrollado con **Spring Boot**. Proyecto de aproximadamente 3 meses, desde el relevamiento de requisitos hasta la puesta en producción: permite gestionar campañas, registrar leads, consultar su estado y calcular indicadores como ROI a partir de datos comerciales.
 
-**Stack:** Java · Spring Boot · Docker · JWT · PostgreSQL · Swagger
+**Stack:** Java 21 · Spring Boot 3 · Spring Data JPA · PostgreSQL 16 · Docker
 
-- Gateway centralizado con routing y circuit breaker
-- Autenticación y autorización con JWT (`ms-auth`)
-- Microservicios independientes: ligas, equipos, partidos, clasificaciones, notificaciones y dashboard
-- Documentación de APIs con Swagger
-- Despliegue orquestado con Docker Compose
+- Registrar campañas de marketing.
+- Asociar leads a campañas.
+- Consultar y actualizar estados de leads/campañas.
+- Calcular métricas por campaña (incluyendo ROI).
+- Exponer API REST documentada con OpenAPI/Swagger.
+
+---
+
+### 🖨️ [SIGEMA — caso de estudio de gestión de manufactura aditiva](https://github.com/Joaquin5362656/SIGEMA)
+> Caso de estudio de un sistema web en Rust para gestionar y programar pedidos de impresión 3D de un laboratorio de FIUBA. Proyecto grupal de 4 personas, desarrollado a lo largo de aproximadamente 3 meses: documenta arquitectura, ADRs, proceso y mi aporte. No incluye código fuente ni datos del cliente.
+
+**Stack:** Rust · Leptos · Axum · PostgreSQL · Docker · Google OIDC · PrusaSlicer · CI
+
+- Ciclo completo: relevamiento con el cliente, propuesta, MVP, entrega académica y adecuación posterior a REST + PostgreSQL para infraestructura universitaria.
+- Mi aporte: búsqueda e historial de tickets, Google SSO con allowlist, correos de notificación y documentación de despliegue.
+- README en inglés y español, con capturas, línea de tiempo, decisiones de diseño y límites explícitos del alcance.
 
 ---
 
@@ -77,27 +88,16 @@ Busco mi **primer trabajo como desarrollador backend Java** (híbrido o presenci
 
 ---
 
-### 🧭 [Sistema de Gestión de Marketing y Leads](https://github.com/Joaquin5362656/Marketing-Lead-Management)
-> Backend del módulo de **Marketing y Leads** para PSA, desarrollado con **Spring Boot**. El sistema permite gestionar campañas, registrar leads, consultar su estado y calcular indicadores como ROI a partir de datos comerciales.
+### ⚙️ [SportPulseMS](https://github.com/Joaquin5362656/Equipo07-SportPulseMS)
+> Sistema backend basado en microservicios para la gestión de ligas, equipos, partidos y estadísticas deportivas, con un gateway centralizado y agregación de datos en tiempo real.
 
-**Stack:** Java 21 · Spring Boot 3 · Spring Data JPA · PostgreSQL 16 · Docker 
+**Stack:** Java · Spring Boot · Docker · JWT · PostgreSQL · Swagger
 
-- Registrar campañas de marketing.
-- Asociar leads a campañas.
-- Consultar y actualizar estados de leads/campañas.
-- Calcular métricas por campaña (incluyendo ROI).
-- Exponer API REST documentada con OpenAPI/Swagger.
-
----
-
-### 🖨️ [SIGEMA — caso de estudio de gestión de manufactura aditiva](https://github.com/Joaquin5362656/SIGEMA)
-> Caso de estudio de un sistema web en Rust para gestionar y programar pedidos de impresión 3D de un laboratorio de FIUBA. Proyecto grupal de 4 personas: documenta arquitectura, ADRs, proceso y mi aporte. No incluye código fuente ni datos del cliente.
-
-**Stack:** Rust · Leptos · Axum · PostgreSQL · Docker · Google OIDC · PrusaSlicer · CI
-
-- Ciclo completo: relevamiento con el cliente, propuesta, MVP, entrega académica y adecuación posterior a REST + PostgreSQL para infraestructura universitaria.
-- Mi aporte: búsqueda e historial de tickets, Google SSO con allowlist, correos de notificación y documentación de despliegue.
-- README en inglés y español, con capturas, línea de tiempo, decisiones de diseño y límites explícitos del alcance.
+- Gateway centralizado con routing y circuit breaker
+- Autenticación y autorización con JWT (`ms-auth`)
+- Microservicios independientes: ligas, equipos, partidos, clasificaciones, notificaciones y dashboard
+- Documentación de APIs con Swagger
+- Despliegue orquestado con Docker Compose
 
 ---
 
