@@ -90,6 +90,17 @@ Busco mi **primer trabajo como desarrollador backend Java** (híbrido o presenci
 
 ---
 
+### 🖨️ [SIGEMA — caso de estudio de gestión de manufactura aditiva](https://github.com/Joaquin5362656/SIGEMA)
+> Caso de estudio de un sistema web en Rust para gestionar y programar pedidos de impresión 3D de un laboratorio de FIUBA. Proyecto grupal de 4 personas: documenta arquitectura, ADRs, proceso y mi aporte. No incluye código fuente ni datos del cliente.
+
+**Stack:** Rust · Leptos · Axum · PostgreSQL · Docker · Google OIDC · PrusaSlicer · CI
+
+- Ciclo completo: relevamiento con el cliente, propuesta, MVP, entrega académica y adecuación posterior a REST + PostgreSQL para infraestructura universitaria.
+- Mi aporte: búsqueda e historial de tickets, Google SSO con allowlist, correos de notificación y documentación de despliegue.
+- README en inglés y español, con capturas, línea de tiempo, decisiones de diseño y límites explícitos del alcance.
+
+---
+
 ### 🎓 Proyectos universitarios (UBA)
 > Trabajos prácticos de la carrera de Ingeniería Informática.
 
